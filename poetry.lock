@@ -4069,14 +4069,14 @@ typing-extensions = "*"
 
 [[package]]
 name = "tahrir-api"
-version = "1.5.6"
+version = "1.5.8"
 description = "An API for interacting with the Tahrir database"
 optional = false
 python-versions = "<4.0.0,>=3.10.0"
 groups = ["main"]
 files = [
-    {file = "tahrir_api-1.5.6-py3-none-any.whl", hash = "sha256:fb98e4c92cbd7049b34390407f4bfa4ab24fc1154d95ef0fb768bdd1f58176a8"},
-    {file = "tahrir_api-1.5.6.tar.gz", hash = "sha256:be8ad34a15f598ab69634de804912c1800ba40f026a0e3704392aa76a0985c84"},
+    {file = "tahrir_api-1.5.8-py3-none-any.whl", hash = "sha256:ab3022b52b66a6f072000b2e392c1f895df499a7c8293c23bc88f67e89996652"},
+    {file = "tahrir_api-1.5.8.tar.gz", hash = "sha256:0323bf032c197cb9ba058e1464dce131589c00dcb8b38699b602688da5cd671b"},
 ]
 
 [package.dependencies]
@@ -4497,4 +4497,4 @@ schemas = ["anitya-schema", "bodhi-messages", "bugzilla2fedmsg-schema", "ci-mess
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "cb5014fd84afb0bf5913054cb0f17f3fa60241370276bb4d3dcaa27ec0d14ae0"
+content-hash = "caf69c92eefb55c70ae3770b0fc80479976221ced3a2aeb24b0da580be190208"
