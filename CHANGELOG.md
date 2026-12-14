@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 2.3.1
+
+- Bump `tahrir-api` from `1.5.6` to `1.5.8` ([e915aba](https://github.com/fedora-infra/fedbadges/commit/e915aba))
+- Use PEP 508-compatible version ranges for `psutil`, `redis`, and `requests-ratelimiter`
+
 ## Version 2.3.0
 
 - Read and store current values in the DB as well ([813a96d](https://github.com/fedora-infra/fedbadges/commit/813a96d>))
