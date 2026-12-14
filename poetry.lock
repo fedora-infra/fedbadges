@@ -4497,4 +4497,4 @@ schemas = ["anitya-schema", "bodhi-messages", "bugzilla2fedmsg-schema", "ci-mess
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "caf69c92eefb55c70ae3770b0fc80479976221ced3a2aeb24b0da580be190208"
+content-hash = "4a746788881eed2e39549c27a29405d166554217954c3883f4f446a1ea8d4110"

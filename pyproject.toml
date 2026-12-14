@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "fedbadges"
-version = "2.3.0"
+version = "2.3.1"
 description = "Fedora Messaging consumer for awarding open badges"
 
 license = "GPL-2.0-or-later"
@@ -39,7 +39,7 @@ pyyaml = "^6.0.1"
 datanommer-models = "^1.4.0"
 #datanommer-models = { git = "https://github.com/fedora-infra/datanommer.git", branch = "stable", subdirectory = "datanommer.models" }
 requests = "^2.31.0"
-psutil = "^5.9.8 || ^6.0.0 || ^7.0.0"
+psutil = ">=5.9.8,<8.0.0"
 fedora-messaging = "^3.6.0"
 backoff = "^2.2.1"
 fasjson-client = "^1.0.8"
@@ -47,8 +47,8 @@ click = "^8.0.0"
 tahrir-api = "^1.5.8"
 dogpile-cache = "^1.3.2"
 pymemcache = "^4.0.0"
-redis = {version = "^5.0.4 || ^6.0.0"}
-requests-ratelimiter = "^0.6.0 || ^0.7.0 || ^0.8.0 || ^0.9.0"
+redis = {version = ">=5.0.4,<7.0.0"}
+requests-ratelimiter = ">=0.6.0,<0.10.0"
 
 # Message schemas. The reference list of all message schemas is in
 # https://github.com/fedora-infra/fedora-messaging/blob/develop/docs/schema-packages.txt
