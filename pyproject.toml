@@ -183,13 +183,13 @@ omit = [
 
 
 [tool.towncrier]
-package = "{{ cookiecutter.slug }}"
-filename = "docs/release_notes.md"
+package = "fedbadges"
+filename = "CHANGELOG.md"
 directory = "changelog.d"
 start_string = "<!-- towncrier release notes start -->\n"
 underlines = ["", "", ""]
 template = "changelog.d/_template.md"
-title_format = "## Version [{version}]({{ cookiecutter.github_url }}/tree/{version}) - {project_date}"
+title_format = "## Version [{version}](https://github.com/fedora-infra/fedbadges/tree/{version}) - {project_date}"
 issue_format = "{issue}"
 
 [[tool.towncrier.type]]

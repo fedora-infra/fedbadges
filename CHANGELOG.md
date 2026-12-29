@@ -1,5 +1,7 @@
 # Changelog
 
+<!-- towncrier release notes start -->
+
 ## Version 2.3.1
 
 - Bump `tahrir-api` from `1.5.6` to `1.5.8` ([e915aba](https://github.com/fedora-infra/fedbadges/commit/e915aba))
